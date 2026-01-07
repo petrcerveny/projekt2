@@ -1,0 +1,313 @@
+html{
+    background-color: black;
+}
+body{
+    margin: 0;
+    font-family: "Roboto Condensed", serif;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0;
+    max-width: 100%;
+}
+header{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f4f4f4;
+    padding: 10px 20px;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+    z-index: 5;
+}
+.logo_header img {
+    height: 70%;
+    width: 50%;
+    margin-top: 7px;
+    margin-left: -45px;
+}
+nav {
+    position: absolute;
+    display: flex;
+    align-items: right;
+    gap: 15px;
+    justify-content: flex-end;
+    font-size: 20px;
+    right: 0;
+    color: white;
+    text-decoration: none;
+    text-shadow: 0 0 1px rgba(253, 191, 98, 0.253), 0 0 10px rgba(250, 169, 64, 0.253), 0 0 15px rgba(252, 166, 53, 0.281);
+    font-family: "Kanit", serif;
+    font-weight: 800;
+    font-style: normal;
+    margin-right: 30px;
+}
+nav a {
+    color: rgb(247, 148, 82);
+    text-decoration: none;
+    align-items: right;
+}
+@media (min-width: 1024px) {
+    nav {
+        position: absolute;
+        display: flex;
+        align-items: right;
+        gap: 80px;
+        justify-content: flex-end;
+        font-size: 50px;
+        right: 0;
+        color: white;
+        text-decoration: none;
+        text-shadow: 0 0 1px rgba(253, 191, 98, 0.253), 0 0 10px rgba(250, 169, 64, 0.253), 0 0 15px rgba(252, 166, 53, 0.281);
+        font-family: "Kanit", serif;
+        font-weight: 800;
+        font-style: normal;
+        margin-right: 120px;
+        transition: color 1s ease;
+    }
+    nav a:hover{
+        color: rgb(247, 134, 59)
+    }
+}
+footer{
+    flex-shrink: 0; /* Footer bude pevný na svém místě */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f7f7f7;
+    padding: 0px 20px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    flex: 0 0 auto;
+    z-index: 3;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    top: 100%;
+}
+.loga{
+    margin-left: 50px;
+}
+.logo_ig img{
+    height: 60px;
+    width: 60px;
+    padding-right: 7px;
+}
+.logo_yt img{
+    height: 60px;
+    width: 60px;
+}
+footer .loga{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.logo_tt img{
+    height: 70px;
+    width: 70px;
+}
+footer h4{
+    font-size: 20px;
+    font-family: "Kanit", serif;
+    text-shadow: 0 12px 16px rgba(0, 0, 0, 0.5);
+}
+.background img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    opacity: 30%;
+    background-color: black;
+    color: black;
+    position: absolute;
+}
+.merch_box{
+    background-color: rgb(255, 255, 255);
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-left: 30px;
+    margin-top: 100px;
+    margin-right: 30px;
+    border-radius: 20px;
+    margin-bottom: 100px;
+    z-index: 2;
+    align-content: center;
+    position: relative;
+    text-align: center;
+    line-height: 1.2;
+    padding-bottom: 10px;
+    box-shadow: 0 12px 16px rgba(0, 0, 0, 0.5);
+    border: 1px;
+}
+.nadpis{
+    font-family: "Kanit", serif;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding-bottom: 30px;
+    font-size: 50px;
+    margin-top: 10px;
+    align-items: flex-start;
+    letter-spacing: 1px;
+    color: rgb(247, 246, 246);
+    text-shadow: 2px 2px 2px rgb(0, 0, 1);
+    text-decoration: underline;
+}
+.grid, .grid_text {
+    display: flex; /* Používáme Flexbox */
+    flex-direction: column; /* Položky se řadí pod sebe */
+    gap: 20px; /* Vzdálenost mezi položkami */
+    list-style: none; /* Odstranění puntíků seznamu */
+    padding: 0; /* Odstranění výchozího odsazení seznamu */
+    margin: 0 auto; /* Zarovnání na střed */
+    align-items: center; /* Vycentrování obsahu v horizontální ose */
+}
+.grid{
+    display: flex;
+    grid-template-columns: repeat(1, 1fr); /* 3 sloupce, každý zabírá 1 díl */
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 50px; /* Mezera mezi položkami */
+    list-style: none; /* Odstranění puntíků seznamu */
+   
+    
+    justify-content: center; /* Horizontální zarovnání */
+    align-content: center;
+}
+.grid_text{
+    display: flex;
+    grid-template-columns: repeat(1, 1fr); /* 3 sloupce, každý zabírá 1 díl */
+    grid-template-rows: repeat(2, 1fr);
+    grid-gap: 20px; /* Mezera mezi položkami */
+    list-style: none; /* Odstranění puntíků seznamu */
+    justify-content: center; /* Horizontální zarovnání */
+    align-content: center;
+}
+.grid_text li {
+    text-align: center; /* Vycentrování obsahu v každé položce */
+    background-color: #f4f4f4; /* Světle šedé pozadí */
+    border-radius: 8px; /* Zaoblené rohy */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Stín */
+    width: 200px;
+}
+.grid li {
+    text-align: center; /* Vycentrování obsahu v každé položce */
+    background-color: #f4f4f4; /* Světle šedé pozadí */
+    border-radius: 8px; /* Zaoblené rohy */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Stín */
+    padding: 10px;
+    width: 200px;
+}
+.grid img {
+    width: 200px; /* Obrázek vyplní šířku položky */
+    height: auto; /* Zachování proporcí */
+    border-radius: 8px; /* Obrázek má stejné zaoblení jako položka */
+}
+.mark{
+    font-size: 10px;
+    margin-top: 50px;
+}
+.grid p {
+    margin: 10px 0 0; /* Odstup od obrázku */
+    font-size: 12px;
+    color: #333;
+}
+.nazev {
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+    text-align: left;
+    padding-left: 20px;
+    text-shadow: 0px 0px 1px rgb(255, 255, 255);
+}
+.cena{
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    text-align: right;
+    padding-right: 20px;
+    text-shadow: 1px 1px 2px rgba(9, 177, 9, 0.5);
+}
+@media (min-width: 1024px) {
+    .merch_box{
+        background-color: rgb(255, 255, 255);
+        padding-top: 50px;
+        padding-left: 50px;
+        padding-right: 50px;
+        margin-left: 250px;
+        margin-top: 100px;
+        margin-right: 250px;
+        border-radius: 20px;
+        margin-bottom: 100px;
+        z-index: 2;
+        align-content: center;
+        position: relative;
+        text-align: center;
+        line-height: 1.2;
+        padding-bottom: 10px;
+        box-shadow: 0 12px 16px rgba(0, 0, 0, 0.5);
+        border: 1px;
+    }
+    .nadpis{
+        font-family: "Kanit", serif;
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        padding-bottom: 30px;
+        font-size: 50px;
+        margin-top: 10px;
+        align-items: flex-start;
+        letter-spacing: 1px;
+        color: rgb(247, 246, 246);
+        text-shadow: 2px 2px 2px rgb(0, 0, 1);
+        text-decoration: underline;
+    }
+    .grid {
+        display: grid; /* Použití CSS gridu */
+        grid-template-columns: repeat(3, 1fr); /* 3 sloupce */
+        grid-gap: 10px; /* Mezera mezi položkami */
+        justify-content: center; /* Zarovnání na střed */
+        list-style: none; /* Odstranění puntíků seznamu */
+        padding: 0;
+        margin: 0;
+        margin-left: 250px;
+        margin-right: 200px;
+    }
+    .grid li {
+        text-align: center; /* Vycentrování obsahu v každé položce */
+        background-color: #f4f4f4; /* Světle šedé pozadí */
+        border-radius: 8px; /* Zaoblené rohy */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Stín */
+        width: 200px;
+    }
+    .grid img {
+        width: 200px; /* Obrázek vyplní šířku položky */
+        height: auto; /* Zachování proporcí */
+        border-radius: 8px; /* Obrázek má stejné zaoblení jako položka */
+    }
+    .mark{
+        font-size: 10px;
+        margin-top: 50px;
+    }
+    .grid p {
+        margin: 10px 0 0; /* Odstup od obrázku */
+        font-size: 12px;
+        color: #333;
+    }
+    .nazev {
+        font-size: 12px;
+        font-weight: bold;
+        color: #333;
+        text-align: left;
+        padding-left: 20px;
+        text-shadow: 0px 0px 1px rgb(255, 255, 255);
+    }
+    .cena{
+        font-size: 16px;
+        font-weight: bold;
+        color: #333;
+        text-align: right;
+        padding-right: 20px;
+        text-shadow: 1px 1px 2px rgba(9, 177, 9, 0.5);
+    }
+}
